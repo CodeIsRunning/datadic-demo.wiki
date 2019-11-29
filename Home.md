@@ -2,8 +2,8 @@ Welcome to the datadic-demo wiki!
 
 不用运行项目，test下有直接可以运行的测试方法，可直接用，用的时候配置一下properties文件数据库的连接
 
-`
-@SpringBootTest
+
+`@SpringBootTest
 class DatadicDemoApplicationTests {
 
     @Resource
@@ -17,6 +17,4 @@ class DatadicDemoApplicationTests {
 
         //oracle("TJADMIN",list,true);
         mysql("jpa",null,false);
-    }
-`
-
+    }`
