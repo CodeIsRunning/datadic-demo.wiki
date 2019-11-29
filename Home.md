@@ -17,3 +17,5 @@ class DatadicDemoApplicationTests {
         //oracle("TJADMIN",list,true);
         mysql("jpa",null,false);
     }
+}
+
