@@ -4,6 +4,7 @@ Welcome to the datadic-demo wiki!
 
 
 `
+@SpringBootTest
 class DatadicDemoApplicationTests {
 
     @Resource
@@ -17,4 +18,6 @@ class DatadicDemoApplicationTests {
 
         //oracle("TJADMIN",list,true);
         mysql("jpa",null,false);
-    }`
+    }
+}
+`
